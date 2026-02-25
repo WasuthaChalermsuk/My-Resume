@@ -4,7 +4,7 @@ import axios from 'axios'; // <-- 1. เปิด API จริง
 // (ข้อมูลจำลอง ปิดไปได้เลย)
 // import { mockProducts } from '../../data/mockData'; 
 
-const PRODUCTS_URL = 'http://localhost:3000/products'; // <-- 2. เปิด API จริง
+const PRODUCTS_URL = 'https://my-shoe-store-api.onrender.com/products';
 
 // (Action ดึงข้อมูล - R)
 export const fetchProducts = createAsyncThunk(
