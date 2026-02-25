@@ -4,7 +4,7 @@ import { ProductsModule } from './products/products.module';
 
 @Module({
   imports: [
-    MongooseModule.forRoot('mongodb://localhost:27017/shoestore'),
+    MongooseModule.forRoot(process.env.DATABASE_URL || 'mongodb://localhost:27017/shoestore'),
     ProductsModule,
   ],
 })
